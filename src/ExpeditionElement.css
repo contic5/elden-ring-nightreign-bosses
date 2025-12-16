@@ -1,0 +1,15 @@
+.grid
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 10px;
+    row-gap: 10px;
+    padding: 10px;
+    background-color: rgb(117, 102, 199);
+}
+.ExpeditionElement
+{
+    margin-bottom: 25px;
+    padding:5px;
+    background-color: rgb(165, 153, 230);
+}
